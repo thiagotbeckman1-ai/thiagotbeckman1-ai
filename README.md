@@ -4,7 +4,7 @@
 
 <img width="100%" alt="Thiago Beckman" src="https://capsule-render.vercel.app/api?type=waving&color=0:101D32,100:D8B779&height=200&section=header&text=Thiago%20Beckman&fontColor=F4F6F8&fontSize=46&fontAlignY=36&desc=SALES%20%2B%20AI%20%2B%20DATA%20%C2%B7%20CEO%20da%20GTS&descAlignY=58&descColor=F4F6F8&descSize=19&animation=fadeIn"/>
 
-<img alt="" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1300&color=D8B779&center=true&vCenter=true&width=720&lines=Vendas+mais+inteligentes.+Neg%C3%B3cios+mais+eficientes.;15%2B+anos+em+vendas+consultivas+e+enterprise;Agentes+de+IA+que+trabalham+para+o+comercial;Belém%2FPA+%E2%86%92+atendimento+em+todo+o+Brasil"/>
+<img alt="" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1300&color=D8B779&center=true&vCenter=true&width=720&lines=Vendas+mais+inteligentes.+Neg%C3%B3cios+mais+eficientes.;15%2B+anos+em+vendas+consultivas+e+enterprise;Agentes+de+IA+que+trabalham+para+o+comercial;Bel%C3%A9m%2FPA+%E2%86%92+atendimento+em+todo+o+Brasil"/>
 
 <br/>
 
