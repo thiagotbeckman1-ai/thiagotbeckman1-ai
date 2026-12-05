@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330">
+<style>
+.c{opacity:0;animation:in .7s ease forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.t{font:700 13px 'Segoe UI', Helvetica, Arial, sans-serif;letter-spacing:3px;fill:#D8B779}
+.b{font:700 26px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.bs{font:700 20px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.s{font:400 13px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#9FB0C8}
+.tag{font:600 11px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#D8B779;letter-spacing:1px}
+</style>
+<rect width="860" height="330" rx="16" fill="#101D32"/>
+<rect x="0.5" y="0.5" width="859" height="329" rx="16" fill="none" stroke="#B8995F" stroke-opacity=".35"/>
+<text x="24" y="36" class="t">PORTFÓLIO GTS</text>
+<g class="c" style="animation-delay:0.00s"><rect x="24.0" y="56" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="24.0" y="56" width="4" height="118" rx="2" fill="#D8B779"/><text x="42.0" y="96" class="bs">SearchIN</text><text x="42.0" y="120" class="tag">B2C</text><text x="42.0" y="139" class="s">searchin.com.br</text></g>
+<g class="c" style="animation-delay:0.12s"><rect x="299.3" y="56" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="299.3" y="56" width="4" height="118" rx="2" fill="#D8B779"/><text x="317.3" y="96" class="bs">DataPlay</text><text x="317.3" y="120" class="tag">B2C · BEACH TENNIS</text><text x="317.3" y="139" class="s">análise de desempenho com IA</text></g>
+<g class="c" style="animation-delay:0.24s"><rect x="574.7" y="56" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="574.7" y="56" width="4" height="118" rx="2" fill="#D8B779"/><text x="592.7" y="96" class="bs">SpeakIN</text><text x="592.7" y="120" class="tag">B2C · IDIOMAS</text><text x="592.7" y="139" class="s">aprendizado de idiomas com IA</text></g>
+<g class="c" style="animation-delay:0.36s"><rect x="24.0" y="188" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="24.0" y="188" width="4" height="118" rx="2" fill="#D8B779"/><text x="42.0" y="228" class="bs">Radar 360</text><text x="42.0" y="252" class="tag">B2B · PROSPECÇÃO</text><text x="42.0" y="271" class="s">inteligência para achar clientes</text></g>
+<g class="c" style="animation-delay:0.48s"><rect x="299.3" y="188" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="299.3" y="188" width="4" height="118" rx="2" fill="#D8B779"/><text x="317.3" y="228" class="bs">Agente de Cobrança</text><text x="317.3" y="252" class="tag">B2B · CRÉDITO</text><text x="317.3" y="271" class="s">prioriza quem cobrar primeiro</text></g>
+<g class="c" style="animation-delay:0.60s"><rect x="574.7" y="188" width="261.3" height="118" rx="12" fill="#17284A"/><rect x="574.7" y="188" width="4" height="118" rx="2" fill="#D8B779"/><text x="592.7" y="228" class="bs">Agentes C-level</text><text x="592.7" y="252" class="tag">B2B · GESTÃO</text><text x="592.7" y="271" class="s">CMO · CINO · DPO · COO · CCO · CLO</text></g>
+</svg>

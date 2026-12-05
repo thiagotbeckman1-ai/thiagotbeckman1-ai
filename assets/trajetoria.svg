@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278">
+<style>
+.c{opacity:0;animation:in .7s ease forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.t{font:700 13px 'Segoe UI', Helvetica, Arial, sans-serif;letter-spacing:3px;fill:#D8B779}
+.b{font:700 26px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.bs{font:700 20px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.s{font:400 13px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#9FB0C8}
+.tag{font:600 11px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#D8B779;letter-spacing:1px}
+</style>
+<rect width="860" height="278" rx="16" fill="#101D32"/>
+<rect x="0.5" y="0.5" width="859" height="277" rx="16" fill="none" stroke="#B8995F" stroke-opacity=".35"/>
+<text x="24" y="36" class="t">TRAJETÓRIA</text>
+<g class="c" style="animation-delay:0.00s"><rect x="24.0" y="56" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="24.0" y="56" width="4" height="92" rx="2" fill="#D8B779"/><text x="42.0" y="96" class="bs">Serasa Experian</text><text x="42.0" y="120" class="s">dados e crédito</text></g>
+<g class="c" style="animation-delay:0.12s"><rect x="230.5" y="56" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="230.5" y="56" width="4" height="92" rx="2" fill="#D8B779"/><text x="248.5" y="96" class="bs">BoaVista</text><text x="248.5" y="120" class="s">Equifax · dados e crédito</text></g>
+<g class="c" style="animation-delay:0.24s"><rect x="437.0" y="56" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="437.0" y="56" width="4" height="92" rx="2" fill="#D8B779"/><text x="455.0" y="96" class="bs">DocuSign</text><text x="455.0" y="120" class="s">assinatura digital</text></g>
+<g class="c" style="animation-delay:0.36s"><rect x="643.5" y="56" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="643.5" y="56" width="4" height="92" rx="2" fill="#D8B779"/><text x="661.5" y="96" class="bs">SPC Brasil</text><text x="661.5" y="120" class="s">dados e crédito</text></g>
+<g class="c" style="animation-delay:0.48s"><rect x="24.0" y="162" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="24.0" y="162" width="4" height="92" rx="2" fill="#D8B779"/><text x="42.0" y="202" class="bs">PagBank</text><text x="42.0" y="226" class="s">meios de pagamento</text></g>
+<g class="c" style="animation-delay:0.60s"><rect x="230.5" y="162" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="230.5" y="162" width="4" height="92" rx="2" fill="#D8B779"/><text x="248.5" y="202" class="bs">Sankhya</text><text x="248.5" y="226" class="s">ERP</text></g>
+<g class="c" style="animation-delay:0.72s"><rect x="437.0" y="162" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="437.0" y="162" width="4" height="92" rx="2" fill="#D8B779"/><text x="455.0" y="202" class="bs">Auto Avaliar</text><text x="455.0" y="226" class="s">setor automotivo</text></g>
+<g class="c" style="animation-delay:0.84s"><rect x="643.5" y="162" width="192.5" height="92" rx="12" fill="#17284A"/><rect x="643.5" y="162" width="4" height="92" rx="2" fill="#D8B779"/><text x="661.5" y="202" class="bs">Dealerspace</text><text x="661.5" y="226" class="s">setor automotivo</text></g>
+</svg>

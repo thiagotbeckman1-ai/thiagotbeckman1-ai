@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="506" viewBox="0 0 420 506">
+<style>
+.c{opacity:0;animation:in .7s ease forwards}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.t{font:700 13px 'Segoe UI', Helvetica, Arial, sans-serif;letter-spacing:3px;fill:#D8B779}
+.b{font:700 26px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.bs{font:700 20px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#F4F6F8}
+.s{font:400 13px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#9FB0C8}
+.tag{font:600 11px 'Segoe UI', Helvetica, Arial, sans-serif;fill:#D8B779;letter-spacing:1px}
+</style>
+<rect width="420" height="506" rx="16" fill="#101D32"/>
+<rect x="0.5" y="0.5" width="419" height="505" rx="16" fill="none" stroke="#B8995F" stroke-opacity=".35"/>
+<text x="24" y="36" class="t">O QUE FAÇO HOJE</text>
+<g class="c" style="animation-delay:0.00s"><rect x="24.0" y="56" width="372.0" height="96" rx="12" fill="#17284A"/><rect x="24.0" y="56" width="4" height="96" rx="2" fill="#D8B779"/><text x="42.0" y="96" class="b">CEO</text><text x="42.0" y="120" class="s">GTS · Global Tech Solutions</text></g>
+<g class="c" style="animation-delay:0.12s"><rect x="24.0" y="166" width="372.0" height="96" rx="12" fill="#17284A"/><rect x="24.0" y="166" width="4" height="96" rx="2" fill="#D8B779"/><text x="42.0" y="206" class="b">Consultor</text><text x="42.0" y="230" class="s">Vendas, IA e Dados</text></g>
+<g class="c" style="animation-delay:0.24s"><rect x="24.0" y="276" width="372.0" height="96" rx="12" fill="#17284A"/><rect x="24.0" y="276" width="4" height="96" rx="2" fill="#D8B779"/><text x="42.0" y="316" class="b">Builder</text><text x="42.0" y="340" class="s">Agentes de IA e SaaS</text></g>
+<g class="c" style="animation-delay:0.36s"><rect x="24.0" y="386" width="372.0" height="96" rx="12" fill="#17284A"/><rect x="24.0" y="386" width="4" height="96" rx="2" fill="#D8B779"/><text x="42.0" y="426" class="b">Executivo</text><text x="42.0" y="450" class="s">Vendas enterprise e C-level</text></g>
+</svg>
